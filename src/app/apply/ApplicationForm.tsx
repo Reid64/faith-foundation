@@ -298,11 +298,10 @@ export default function ApplicationForm() {
                 Current housing status
               </label>
               <select id="a-status" name="housingStatus" defaultValue={answers.housingStatus} className={inputClass}>
-                <option>Renting, behind on payments</option>
-                <option>Facing eviction</option>
+                <option>Renting</option>
                 <option>Temporarily staying with others</option>
                 <option>Currently unhoused</option>
-                <option>Renting, at risk of falling behind</option>
+                <option>Other</option>
               </select>
             </div>
             <div>
@@ -310,8 +309,8 @@ export default function ApplicationForm() {
                 What type of assistance do you need?
               </label>
               <select id="a-need" name="assistanceType" defaultValue={answers.assistanceType} className={inputClass}>
-                <option>Rent / housing voucher</option>
-                <option>Help avoiding eviction</option>
+                <option>Down payment voucher</option>
+                <option>Homebuyer instruction and counseling</option>
                 <option>Deposit or move-in assistance</option>
                 <option>Not sure — please advise</option>
               </select>

@@ -78,22 +78,21 @@ export default function HousingVoucherPage() {
           </Reveal>
           <Reveal delay={100}>
             <h2 className="heading-underline mt-5 text-balance text-3xl font-extrabold leading-tight text-navy sm:text-4xl">
-              Keeping families housed, one home at a time
+              Opening the door to homeownership, one family at a time
             </h2>
           </Reveal>
           <Reveal delay={180}>
             <div className="mt-6 space-y-5 text-lg leading-relaxed text-charcoal/80">
               <p>
-                For a family living on the edge, the difference between stable
-                housing and eviction can be a single month&apos;s rent. A reduced
-                shift, a medical bill, or a car repair is all it takes to fall
-                behind — and once a family loses their home, the road back is long
-                and steep. FAITH Foundation&apos;s Housing Voucher Program exists to
-                catch families before they fall. By providing direct housing
-                assistance at the moment it is needed most, we help our neighbors
-                hold on to the stability that everything else in their lives depends
-                upon: their jobs, their children&apos;s schooling, their health, and
-                their hope.
+                For many hardworking Texas families, the down payment is the
+                single largest barrier between renting and owning. A household
+                can manage a monthly payment and still spend years unable to
+                save the lump sum a purchase requires. FAITH Foundation&apos;s
+                Housing Voucher Program exists to close that gap. By providing
+                direct down payment assistance paired with homebuyer
+                instruction, we help our neighbors reach the stability that
+                ownership brings to their jobs, their children&apos;s schooling,
+                their health, and their hope.
               </p>
               <p>
                 What makes this program sustainable is the generosity of our
@@ -221,11 +220,11 @@ export default function HousingVoucherPage() {
             </Reveal>
             <Reveal delay={240}>
               <p className="mt-4 text-lg leading-relaxed text-charcoal/80">
-                Those gifts are converted directly into housing vouchers for
-                families who are struggling with rent. It is a simple, powerful
-                idea: neighbors and community partners sustaining charitable
-                housing for families in need, so people get the support they need
-                to keep their homes — a cycle of generosity that strengthens
+                Those gifts are converted directly into down payment vouchers for
+                families working toward a home of their own. It is a simple,
+                powerful idea: neighbors and community partners sustaining
+                charitable housing for families in need, so people get the
+                support they need to become homeowners — a cycle of generosity that strengthens
                 communities across Texas.
               </p>
             </Reveal>

@@ -114,11 +114,11 @@ export default function DonatePage() {
               </blockquote>
               <div className="mt-8 space-y-5 text-lg leading-relaxed text-charcoal/80">
                 <p>
-                  A single missed paycheck or an unexpected medical bill can push
-                  a hardworking family toward eviction in a matter of weeks. FAITH
-                  Foundation exists to make that impossible choice unnecessary.
-                  When you give, you provide the bridge a family needs to stay in
-                  their home while they get back on their feet.
+                  For a hardworking family, the down payment is often the one
+                  thing standing between renting year after year and owning a
+                  home. FAITH Foundation exists to remove that barrier. When you
+                  give, you provide the bridge a family needs to move from
+                  renting into a home of their own.
                 </p>
                 <p>
                   Your generosity does double duty. It funds the down payment

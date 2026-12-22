@@ -110,7 +110,7 @@ const FAQS = [
   {
     question: "What is the difference between a housing voucher and Section 8?",
     answer:
-      "Section 8 is a federal rental-assistance program run by public housing authorities, with long waitlists and strict federal rules. FAITH Foundation's housing vouchers are privately funded by donors, which lets us move faster and direct help where it is needed most — including down payment assistance that Section 8 does not provide. Our focus is on homeownership and lasting housing stability, not only subsidized rent. Because we are a nonprofit rather than a government agency, we can tailor support to each family through personal case management.",
+      "Section 8 is a federal rental-assistance program run by public housing authorities, with long waitlists and strict federal rules. FAITH Foundation's housing vouchers are privately funded by donors, which lets us move faster and direct help where it is needed most — including down payment assistance that Section 8 does not provide. Our focus is on homeownership and lasting housing stability. We do not pay rent or provide eviction assistance. Because we are a nonprofit rather than a government agency, we can tailor support to each family through personal case management.",
   },
   {
     question: "How do I apply for first-time homebuyer programs in Texas?",

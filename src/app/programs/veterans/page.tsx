@@ -142,7 +142,7 @@ export default function VeteransPathHomePage() {
             <Reveal delay={150}>
               <p>
                 Veterans Path Home exists to keep that promise. We meet veterans
-                where they are — whether that is days from eviction or already
+                where they are — whether that is in unstable housing or already
                 without a home — and we move quickly to secure safe, affordable
                 housing. But we do not stop at a set of keys. We pair every veteran
                 with a case manager who helps untangle the benefits system, rebuild

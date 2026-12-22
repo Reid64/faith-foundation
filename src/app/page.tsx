@@ -31,7 +31,7 @@ const PILLARS = [
   {
     eyebrow: "Pillar Two — Tenancy Hope",
     title: "Housing stability while families prepare to buy",
-    body: "Down payment vouchers, housing assistance, and referrals to HUD-approved counseling partners keep Texas families securely housed today while they build toward ownership tomorrow.",
+    body: "Down payment vouchers, homebuyer instruction, and referrals to HUD-approved counseling partners help Texas families prepare for ownership.",
     href: "/programs/housing-voucher",
     cta: "Explore housing assistance",
     image: PHOTOS.yellow,

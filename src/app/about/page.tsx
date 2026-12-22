@@ -32,7 +32,7 @@ const CORE_VALUES = [
   {
     letter: "T",
     title: "Tenancy",
-    body: "We protect housing stability and tenancy today so a setback never derails a family's road to ownership.",
+    body: "We help families build the habits of a stable, well-kept home today so they are ready for ownership tomorrow.",
   },
   {
     letter: "H",

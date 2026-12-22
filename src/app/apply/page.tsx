@@ -5,9 +5,9 @@ import { img } from "@/lib/images";
 import ApplicationForm from "./ApplicationForm";
 
 export const metadata: Metadata = {
-  title: "Apply for Housing Assistance — FAITH Foundation",
+  title: "Apply for Homeownership Assistance — FAITH Foundation",
   description:
-    "Apply for housing assistance from FAITH Foundation, a 501(c)(3) nonprofit in Burnet, Texas — a confidential application for rent vouchers and eviction help.",
+    "Apply to FAITH Foundation, a 501(c)(3) nonprofit in Burnet, Texas, for a down payment voucher and homebuyer instruction. FAITH Foundation does not pay rent or provide eviction assistance.",
   alternates: { canonical: "/apply" },
 };
 
@@ -62,11 +62,11 @@ export default function ApplyPage() {
           </Reveal>
           <Reveal delay={240}>
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/85">
-              If you are struggling to keep a roof over your head, you are not
-              alone — and you do not have to face it alone. FAITH Foundation
-              provides down payment assistance, housing vouchers, and
-              eviction-prevention support to families across Texas. Start your
-              application below.
+              FAITH Foundation helps Texas families move toward owning a home
+              through down payment vouchers, homebuyer instruction, and
+              referrals to HUD-approved homeownership counseling partners. We
+              do not pay rent, past-due balances, or utilities, and we do not
+              provide eviction assistance. Start your application below.
             </p>
           </Reveal>
         </div>
@@ -88,7 +88,7 @@ export default function ApplyPage() {
           </Reveal>
           <div className="space-y-5 text-lg leading-relaxed text-charcoal/80">
             <Reveal delay={80} as="p">
-              We have designed our housing assistance application to be as
+              We have designed our application to be as
               straightforward and dignified as possible. We know that reaching
               out for help can feel difficult, so we have broken the process into
               four short steps that you can complete in just a few minutes.
@@ -100,16 +100,18 @@ export default function ApplyPage() {
               will personally review your information and reach out — typically
               within three business days — to learn more about your situation and
               walk you through the options available to you. Depending on your
-              circumstances, assistance may include down payment or housing
-              vouchers, help avoiding an eviction, deposit and move-in support,
-              or a referral to a HUD-approved homeownership counseling partner.
+              circumstances, assistance may include a down payment voucher,
+              deposit and move-in support, or a referral to a HUD-approved
+              homeownership counseling partner.
             </Reveal>
             <Reveal delay={200} as="p">
               FAITH Foundation serves families of every background, belief, and
               circumstance without condition or preference. There is no cost to
-              apply. If you are facing an emergency that cannot wait, please call
-              us directly at <strong className="text-navy">888-497-6620</strong>{" "}
-              so we can respond as quickly as possible.
+              apply. FAITH Foundation does not provide emergency rent,
+              utility, or eviction assistance. If you are facing an eviction or
+              an urgent housing emergency, please dial{" "}
+              <strong className="text-navy">2-1-1</strong> to reach 2-1-1
+              Texas, which connects callers with local emergency resources.
             </Reveal>
           </div>
 
