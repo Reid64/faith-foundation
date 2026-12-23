@@ -12,7 +12,6 @@ import {
 } from "@/components/TurnstileWidget";
 
 const INTERESTS = [
-  "Tenancy & life-skills coaching",
   "Event & fundraising support",
   "Administrative & office help",
   "Outreach & community ambassador",

@@ -4,16 +4,11 @@ import VolunteerForm from "./VolunteerForm";
 export const metadata: Metadata = {
   title: "Volunteer — FAITH Foundation",
   description:
-    "Volunteer with FAITH Foundation in Burnet, Texas — coach tenancy and life skills, support events, lend office help, or serve as a community ambassador.",
+    "Volunteer with FAITH Foundation in Burnet, Texas — support events, lend office help, or serve as a community ambassador.",
   alternates: { canonical: "/volunteer" },
 };
 
 const OPPORTUNITIES = [
-  {
-    title: "Tenancy & Life-Skills Coach",
-    commitment: "Flexible",
-    body: "Walk alongside a household navigating leases, landlord relationships, and the day-to-day skills of keeping a stable home. You provide encouragement and accountability through the hard seasons.",
-  },
   {
     title: "Event & Fundraising Volunteer",
     commitment: "Seasonal",
@@ -79,9 +74,8 @@ export default function VolunteerPage() {
             </p>
             <p>
               You do not need special qualifications to make a difference. Our
-              opportunities range from coaching a family through a lease to
-              greeting guests at a fundraiser, from lending administrative
-              support to offering professional expertise. Whatever your gifts,
+              opportunities range from greeting guests at a fundraiser to lending administrative
+              support and offering professional expertise. Whatever your gifts,
               there is a place for you here. We provide orientation and ongoing
               support so that every volunteer feels equipped, confident, and
               valued in their role.
@@ -111,7 +105,7 @@ export default function VolunteerPage() {
               Find the role that fits you
             </h3>
             <p className="text-lg leading-relaxed text-foreground/80">
-              From hands-on coaching to behind-the-scenes support, there is a way
+              From community events to behind-the-scenes support, there is a way
               for everyone to serve. Explore the opportunities below and tell us
               where you would like to help.
             </p>

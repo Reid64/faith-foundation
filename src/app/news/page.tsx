@@ -39,7 +39,7 @@ const NEWS = [
     category: "Volunteers",
     summary:
       "FAITH Foundation has scheduled its first volunteer orientation session, to be held online via Zoom.",
-    body: "We are opening the door to neighbors who want to serve. Our first volunteer orientation is confirmed for October 11, 2026, held online via Zoom, and it will cover our mission, the families our programs are designed to serve, and the ways to get involved — from coaching tenancy and life skills to supporting events and helping families navigate the path to homeownership. No special experience is required, only a willingness to serve. Sign up through our volunteer page and we will send the Zoom link and details ahead of the session. Additional sessions will be announced here and on our events page as our volunteer program grows.",
+    body: "We are opening the door to neighbors who want to serve. Our first volunteer orientation is confirmed for October 11, 2026, held online via Zoom, and it will cover our mission, the families our programs are designed to serve, and the ways to get involved — from supporting events to helping families navigate the path to homeownership. No special experience is required, only a willingness to serve. Sign up through our volunteer page and we will send the Zoom link and details ahead of the session. Additional sessions will be announced here and on our events page as our volunteer program grows.",
   },
   {
     slug: "first-annual-impact-summary-commitment",

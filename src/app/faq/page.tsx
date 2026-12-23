@@ -75,7 +75,7 @@ const FAQS = [
   {
     question: "How can I volunteer with FAITH Foundation?",
     answer:
-      "We welcome volunteers as tenancy and life-skills coaches, event and fundraising helpers, office and administrative support, community ambassadors, and skilled professionals. Visit our Volunteer page to see opportunities and sign up; we will match you with a role that fits your time and gifts.",
+      "We welcome volunteers as event and fundraising helpers, office and administrative support, community ambassadors, and skilled professionals. Visit our Volunteer page to see opportunities and sign up; we will match you with a role that fits your time and gifts.",
   },
   {
     question: "Where is FAITH Foundation located and what are your hours?",

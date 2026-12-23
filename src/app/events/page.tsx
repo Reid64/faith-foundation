@@ -17,7 +17,7 @@ const EVENTS = [
     title: "Volunteer Orientation — Zoom",
     location: "Online (Zoom)",
     description:
-      "Join us for our first volunteer orientation on Zoom. This session covers our mission, the families we serve, and the many ways to get involved — from coaching tenancy and life skills to helping families navigate the path to homeownership. No special experience required, only a willingness to serve. Sign up through our volunteer page and we will send you the Zoom link and details ahead of the event.",
+      "Join us for our first volunteer orientation on Zoom. This session covers our mission, the families we serve, and the many ways to get involved — from supporting events to helping families navigate the path to homeownership. No special experience required, only a willingness to serve. Sign up through our volunteer page and we will send you the Zoom link and details ahead of the event.",
   },
   {
     date: "November 24, 2026",

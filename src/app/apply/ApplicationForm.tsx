@@ -163,17 +163,15 @@ export default function ApplicationForm() {
           Application received
         </h3>
         <p className="mt-3 text-lg leading-relaxed text-charcoal/80">
-          Thank you for trusting FAITH Foundation with your story. Your housing
-          assistance application has been delivered to our team. A caseworker
+          Thank you for trusting FAITH Foundation with your story. Your
+          application has been delivered to our team. A caseworker
           will review your information and contact you within three business
           days.
         </p>
         <p className="mt-4 text-lg leading-relaxed text-charcoal/80">
-          If you are facing an immediate emergency, please call us right away at{" "}
-          <a href="tel:+18884976620" className="font-semibold text-gold-dark">
-            888-497-6620
-          </a>
-          .
+          FAITH Foundation does not provide emergency rent, utility, or eviction
+          assistance. For an urgent housing emergency, please dial 2-1-1 to
+          reach 2-1-1 Texas.
         </p>
       </div>
     );
