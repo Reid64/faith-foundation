@@ -101,7 +101,7 @@ export default function ApplyPage() {
               within three business days — to learn more about your situation and
               walk you through the options available to you. Depending on your
               circumstances, assistance may include a down payment voucher,
-              deposit and move-in support, or a referral to a HUD-approved
+              deposit support, or a referral to a HUD-approved
               homeownership counseling partner.
             </Reveal>
             <Reveal delay={200} as="p">

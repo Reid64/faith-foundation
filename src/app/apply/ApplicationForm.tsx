@@ -311,7 +311,7 @@ export default function ApplicationForm() {
               <select id="a-need" name="assistanceType" defaultValue={answers.assistanceType} className={inputClass}>
                 <option>Down payment voucher</option>
                 <option>Homebuyer instruction and counseling</option>
-                <option>Deposit or move-in assistance</option>
+                <option>Deposit assistance</option>
                 <option>Not sure — please advise</option>
               </select>
             </div>
