@@ -218,12 +218,11 @@ export default function HomeownershipPage() {
             </Reveal>
             <Reveal delay={100}>
               <h2 className="heading-underline mt-5 text-balance text-3xl font-extrabold leading-tight text-navy sm:text-4xl">
-                Your home, another family&apos;s hope
+                How our programs are funded
               </h2>
             </Reveal>
             <Reveal delay={180}>
               <p className="mt-6 text-lg leading-relaxed text-charcoal/80">
-                When you are ready to buy, your journey is part of something larger.
                 Our charitable housing programs are{" "}
                 <strong className="text-navy">
                   made possible by charitable gifts and corporate donations
@@ -241,8 +240,7 @@ export default function HomeownershipPage() {
                 HUD-approved counseling we connect you with and the voucher program
                 that provides down payment assistance are all part of one renewable
                 cycle of community uplift —
-                rooted in faith and powered by neighbors helping neighbors. Your
-                homeownership journey can be the spark that keeps it turning.
+                rooted in faith and powered by neighbors helping neighbors.
               </p>
             </Reveal>
           </div>

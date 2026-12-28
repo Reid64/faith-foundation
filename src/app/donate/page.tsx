@@ -26,7 +26,7 @@ const TIERS = [
   {
     amount: "$100",
     name: "Advocate",
-    body: "Helps build a down payment assistance voucher that moves a family closer to owning a discounted home of their own.",
+    body: "Helps build a down payment assistance voucher that moves a family closer to owning a home of their own.",
     featured: true,
   },
   {

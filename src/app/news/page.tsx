@@ -17,8 +17,8 @@ export const metadata: Metadata = {
  * FAITH Foundation is newly established and has no completed program outcomes
  * yet. Nothing on this page may claim a result that has not happened. Every
  * forward-looking item here must stay consistent with the confirmed dates on
- * /events (volunteer orientation: October 11, 2026; first annual impact
- * summary: November 24, 2026) and with /impact, which reports targets rather
+ * /events (volunteer orientation: October 11, 2026) and with /impact, which
+ * says the first annual impact summary was not published and reports targets rather
  * than results. This page is our own newsroom — it is not press coverage, and
  * it must never be presented as such.
  */
@@ -43,12 +43,12 @@ const NEWS = [
   },
   {
     slug: "first-annual-impact-summary-commitment",
-    title: "We Will Publish Our First Annual Impact Summary in November 2026",
+    title: "Our First Annual Impact Summary Has Not Been Published Yet",
     date: "April 18, 2026",
     category: "Transparency",
     summary:
-      "FAITH Foundation has committed to publishing its first annual impact summary on November 24, 2026 — reporting actual results, not intentions.",
-    body: "Transparent stewardship means publishing what actually happened, on a date we commit to in advance. FAITH Foundation will publish its first annual impact summary on November 24, 2026. It will lay out in plain language how many families were served, how down payment assistance was distributed, and how each category of giving was put to work. Because we are a newly established 501(c)(3), that first summary will report our earliest results honestly — including where we fell short of our Year One targets. Until it is published, the figures on our impact page are clearly labelled as targets and standards rather than outcomes, and our financial transparency page explains how gifts are designated and used.",
+      "We had committed to publishing our first annual impact summary on November 24, 2026. We have not published it, and we have no program results to report yet.",
+    body: "Update, December 2026: In April we committed to publishing our first annual impact summary on November 24, 2026. That date has passed and we have not published it. FAITH Foundation is a newly established 501(c)(3) and has no program results to report yet. When there are verified results, we will report them on our impact page in plain language, including where we fall short of our Year One targets. Until then, the figures on our impact page are clearly labelled as targets and standards rather than outcomes, and our financial transparency page explains how gifts are designated and used.",
   },
 ];
 
