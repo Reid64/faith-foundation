@@ -121,7 +121,7 @@ export default function ApplicationForm() {
   function emailFallback() {
     const a = attempt;
     openMailto(
-      `Housing assistance application — ${a.first_name ?? ""} ${a.last_name ?? ""}`.trim(),
+      `Down payment assistance application — ${a.first_name ?? ""} ${a.last_name ?? ""}`.trim(),
       [
         ["First name", a.first_name ?? ""],
         ["Last name", a.last_name ?? ""],
@@ -136,7 +136,7 @@ export default function ApplicationForm() {
         ["Description of situation", a.description_of_situation ?? ""],
         ["Certified accurate and consented to contact", a.certified_and_consented ?? ""],
       ],
-      "Sent from the FAITH Foundation website housing assistance application."
+      "Sent from the FAITH Foundation website down payment assistance application."
     );
   }
 
@@ -309,7 +309,6 @@ export default function ApplicationForm() {
               <select id="a-need" name="assistanceType" defaultValue={answers.assistanceType} className={inputClass}>
                 <option>Down payment voucher</option>
                 <option>Homebuyer instruction and counseling</option>
-                <option>Deposit assistance</option>
                 <option>Not sure — please advise</option>
               </select>
             </div>

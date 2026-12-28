@@ -183,7 +183,7 @@ export default function SecondChanceReentryPage() {
             <Reveal delay={200}>
               <p>
                 This program is sustained by donations from individuals, businesses,
-                and community partners whose generosity funds direct housing
+                and community partners whose generosity funds direct down payment
                 assistance that helps families move toward homeownership. As Texas
                 grows, so does our capacity to welcome neighbors home and help them
                 stay there.

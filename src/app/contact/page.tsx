@@ -5,7 +5,7 @@ import ContactForm from "./ContactForm";
 export const metadata: Metadata = {
   title: "Contact Us — FAITH Foundation",
   description:
-    "Contact FAITH Foundation in Burnet, TX at 888-497-6620 about housing assistance, donations, volunteering, or corporate giving. We respond personally.",
+    "Contact FAITH Foundation in Burnet, TX at 888-497-6620 about down payment assistance, donations, volunteering, or corporate giving. We respond personally.",
   alternates: { canonical: "/contact" },
 };
 
@@ -26,7 +26,7 @@ export default function ContactPage() {
             Get in <span className="text-gold">touch</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/85">
-            Whether you need housing assistance, want to make a gift, hope to
+            Whether you need down payment assistance, want to make a gift, hope to
             volunteer, or simply have a question, the FAITH Foundation team is
             here for you. Reach out and a real person will respond — no phone
             trees, no run-around.

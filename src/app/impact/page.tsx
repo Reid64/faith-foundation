@@ -43,7 +43,7 @@ const STORIES = [
   {
     name: "Illustrative — Veterans Path Home",
     lead: "What this program is designed to do",
-    body: "A veteran leaving service struggles to navigate the benefits and housing systems at the same time. Veterans Path Home is designed to pair housing assistance with hands-on help understanding VA benefits, so that stable housing and the paperwork behind it are solved together rather than one at a time. This describes the intended outcome of the program, not a past case.",
+    body: "A veteran leaving service struggles to navigate the benefits and housing systems at the same time. Veterans Path Home is designed to pair down payment assistance with hands-on help understanding VA benefits, so that stable housing and the paperwork behind it are solved together rather than one at a time. This describes the intended outcome of the program, not a past case.",
   },
   {
     name: "Illustrative — Down payment assistance",

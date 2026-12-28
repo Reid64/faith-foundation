@@ -29,11 +29,11 @@ const PILLARS = [
     accent: "green" as const,
   },
   {
-    eyebrow: "Pillar Two — Tenancy Hope",
-    title: "Housing stability while families prepare to buy",
+    eyebrow: "Pillar Two — Homebuyer Readiness",
+    title: "Instruction and counseling that prepare families to buy",
     body: "Down payment vouchers, homebuyer instruction, and referrals to HUD-approved counseling partners help Texas families prepare for ownership.",
     href: "/programs/housing-voucher",
-    cta: "Explore housing assistance",
+    cta: "Explore down payment assistance",
     image: PHOTOS.yellow,
     alt: "A bright, freshly built family home under a clear Texas sky",
     caption:
@@ -154,7 +154,7 @@ export default function Home() {
                 For most families the hardest part of buying a home isn&apos;t
                 the monthly payment — it&apos;s the down payment. FAITH
                 Foundation exists to close that gap. Through down payment
-                assistance vouchers and housing support, we help our neighbors
+                assistance vouchers and homebuyer instruction, we help our neighbors
                 move from renting to owning.
               </p>
             </Reveal>
@@ -167,7 +167,7 @@ export default function Home() {
             </Reveal>
             <Reveal delay={300}>
               <p className="mt-4 border-l-4 border-green/40 pl-5 text-base leading-relaxed text-charcoal/70">
-                Our housing vouchers are funded by the generosity of individual
+                Our down payment vouchers are funded by the generosity of individual
                 and corporate donors whose gifts are directed entirely toward
                 down payment assistance for Texas families working toward
                 homeownership.
@@ -206,7 +206,7 @@ export default function Home() {
               Two pillars, one foundation
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-charcoal/75">
-              Down payment assistance and housing stability are stronger
+              Down payment assistance and homebuyer readiness are stronger
               together. Here is how each pillar lifts a family toward ownership.
             </p>
           </Reveal>

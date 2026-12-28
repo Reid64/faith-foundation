@@ -36,7 +36,7 @@ const STAGES = [
   {
     number: "4",
     title: "Permanent housing",
-    body: "The goal of the journey: a stable home of your own. We connect residents to our housing vouchers and down payment assistance, opening the path from a stable address to a home they own.",
+    body: "The goal of the journey: a stable home of your own. We connect residents to our down payment vouchers, opening the path from a stable address to a home they own.",
   },
 ];
 
@@ -148,7 +148,7 @@ export default function RecoveryHousingPage() {
                 <p>
                   Like all of our programs, Recovery Housing is sustained by donations
                   from individuals, businesses, and community partners whose generosity
-                  funds direct housing assistance on the path toward homeownership. That
+                  funds direct down payment assistance on the path toward homeownership. That
                   steady support lets us help neighbors reclaim their lives while
                   strengthening communities across Texas.
                 </p>

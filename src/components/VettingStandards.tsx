@@ -19,7 +19,7 @@ const REQUIREMENTS = [
   },
   {
     title: "Personal Statement",
-    body: "A written personal statement describing the applicant's journey, current circumstances, goals for stable housing, and commitment to the responsibilities of tenancy and community participation.",
+    body: "A written personal statement describing the applicant's journey, current circumstances, goals for stable housing, and commitment to the responsibilities of homeownership and community participation.",
   },
 ];
 

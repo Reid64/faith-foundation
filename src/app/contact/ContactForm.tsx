@@ -165,7 +165,7 @@ export default function ContactForm() {
             className="w-full rounded-xl border border-navy/15 bg-white px-4 py-3 text-charcoal placeholder:text-charcoal/40 focus:border-green focus:outline-none focus:ring-2 focus:ring-green/40"
           >
             <option>General inquiry</option>
-            <option>Housing assistance</option>
+            <option>Down payment assistance</option>
             <option>Making a donation</option>
             <option>Volunteering</option>
             <option>Corporate giving</option>

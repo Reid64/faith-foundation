@@ -114,7 +114,7 @@ const ORGANIZATION_SCHEMA = {
     },
     {
       "@type": "ContactPoint",
-      contactType: "Housing assistance applications",
+      contactType: "Down payment assistance applications",
       telephone: "+1-888-497-6620",
       email: "info@faithfoundationsf.org",
       url: `${SITE_URL}/apply/`,
@@ -129,7 +129,7 @@ const ORGANIZATION_SCHEMA = {
   knowsAbout: [
     "affordable housing",
     "down payment assistance",
-    "housing vouchers",
+    "down payment vouchers",
     "veteran housing",
     "reentry housing",
     "recovery housing",

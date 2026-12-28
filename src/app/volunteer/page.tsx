@@ -12,7 +12,7 @@ const OPPORTUNITIES = [
   {
     title: "Event & Fundraising Volunteer",
     commitment: "Seasonal",
-    body: "Help plan and staff the community events and campaigns that fund our housing vouchers. From setup to greeting guests, your energy keeps our fundraising mission moving forward.",
+    body: "Help plan and staff the community events and campaigns that fund our down payment vouchers. From setup to greeting guests, your energy keeps our fundraising mission moving forward.",
   },
   {
     title: "Office & Administrative Helper",

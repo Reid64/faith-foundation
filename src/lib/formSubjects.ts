@@ -4,7 +4,7 @@
  * Both sides read this: the forms send `FORM_SUBJECTS.x`, and
  * /api/forms/submit accepts only values from this object. Writing the allowlist
  * out by hand in the route was the first version, and it was already wrong —
- * the application form sends "Housing Assistance Application", not "Housing
+ * the application form sends "Down Payment Voucher Application", not "Housing
  * Voucher Application", which would have rejected every application with
  * "Unknown form." A shared constant removes that whole class of drift.
  *
@@ -18,7 +18,7 @@
 export const FORM_SUBJECTS = {
   contact: "FAITH Foundation — Contact Form Submission",
   volunteer: "FAITH Foundation — Volunteer Application",
-  apply: "FAITH Foundation — Housing Assistance Application",
+  apply: "FAITH Foundation — Down Payment Voucher Application",
   newsletter: "FAITH Foundation — Newsletter Signup",
   impactReceipt: "Impact Receipt Request",
 } as const;

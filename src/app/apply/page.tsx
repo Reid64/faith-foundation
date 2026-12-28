@@ -52,7 +52,7 @@ export default function ApplyPage() {
         <div className="relative mx-auto max-w-4xl px-6 pb-20 pt-40 text-center sm:px-8 sm:pt-44">
           <Reveal>
             <span className="inline-flex items-center rounded-full border border-green/50 bg-green/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-green-light backdrop-blur">
-              Housing Assistance Application
+              Down Payment Voucher Application
             </span>
           </Reveal>
           <Reveal delay={120}>
@@ -66,7 +66,9 @@ export default function ApplyPage() {
               through down payment vouchers, homebuyer instruction, and
               referrals to HUD-approved homeownership counseling partners. We
               do not pay rent, past-due balances, or utilities, and we do not
-              provide eviction assistance. Start your application below.
+              provide eviction assistance. A voucher adds to the money you bring
+              toward your own down payment; it does not replace it. Start your
+              application below.
             </p>
           </Reveal>
         </div>
@@ -100,8 +102,8 @@ export default function ApplyPage() {
               will personally review your information and reach out — typically
               within three business days — to learn more about your situation and
               walk you through the options available to you. Depending on your
-              circumstances, assistance may include a down payment voucher,
-              deposit support, or a referral to a HUD-approved
+              circumstances, assistance may include a down payment voucher
+              or a referral to a HUD-approved
               homeownership counseling partner.
             </Reveal>
             <Reveal delay={200} as="p">

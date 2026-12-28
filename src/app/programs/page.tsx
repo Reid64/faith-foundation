@@ -8,7 +8,7 @@ import BackgroundSwirls from "@/components/BackgroundSwirls";
 export const metadata: Metadata = {
   title: "Programs — FAITH Foundation",
   description:
-    "Explore FAITH Foundation's programs — homeownership, down payment vouchers, housing assistance, and supporting services across Texas.",
+    "Explore FAITH Foundation's programs — homeownership, down payment vouchers, homebuyer counseling referrals, and supporting services across Texas.",
   alternates: { canonical: "/programs" },
 };
 
@@ -25,9 +25,9 @@ const PROGRAMS = [
   {
     href: "/programs/housing-voucher",
     eyebrow: "Flagship Program",
-    title: "Down Payment & Housing Vouchers",
-    body: "Direct down payment assistance funded by corporate and individual donations — becoming vouchers that help neighboring families across Texas into stable housing of their own.",
-    cta: "Explore Housing Vouchers",
+    title: "Down Payment Vouchers",
+    body: "Direct down payment assistance funded by corporate and individual donations — becoming vouchers that help neighboring families across Texas into homes of their own.",
+    cta: "Explore Down Payment Vouchers",
     // Featured large card with image
     span: "lg:col-span-4",
     featured: true,
@@ -38,7 +38,7 @@ const PROGRAMS = [
     href: "/programs/veterans",
     eyebrow: "Veterans",
     title: "Veterans Path Home",
-    body: "Housing stability support, benefits navigation, and case management that help veterans across Texas move from housing instability to a stable home of their own.",
+    body: "Down payment assistance, benefits navigation, and case management that help veterans across Texas work toward a home of their own.",
     cta: "Explore Veterans Path Home",
     span: "lg:col-span-2",
   },
@@ -96,9 +96,9 @@ export default function ProgramsPage() {
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/85">
               FAITH Foundation&apos;s mission is helping families across Texas
               achieve homeownership through down payment assistance vouchers and
-              housing support. Every program below is built to move our neighbors
-              from renting to a home of their own — supported by services that keep
-              them stable along the way.
+              homebuyer instruction. Every program below is built to move our neighbors
+              from renting to a home of their own — supported by instruction that prepares
+              them along the way.
             </p>
           </Reveal>
         </div>
@@ -216,8 +216,8 @@ export default function ProgramsPage() {
                 <p>
                   FAITH Foundation&apos;s mission is helping families across Texas
                   reach homeownership through down payment assistance vouchers and
-                  housing support. Every program orbits that goal — strengthening a
-                  family&apos;s housing stability today and carrying them toward a
+                  homebuyer instruction. Every program orbits that goal — preparing a
+                  family today and carrying them toward a
                   home they can own and keep tomorrow.
                 </p>
                 <p>

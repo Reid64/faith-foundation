@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const COMMITMENTS = [
   {
     title: "Every dollar is stewarded with care",
-    body: "We treat each gift as a sacred trust. Donations are directed toward measurable impact — down payment assistance vouchers, our housing voucher program, and supporting instruction programs — never toward waste or excess. Stewardship is not a slogan for us; it is a commitment that shapes every financial decision we make.",
+    body: "We treat each gift as a sacred trust. Donations are directed toward measurable impact — down payment assistance vouchers and supporting instruction programs — never toward waste or excess. Stewardship is not a slogan for us; it is a commitment that shapes every financial decision we make.",
   },
   {
     title: "We report our outcomes openly",
@@ -100,8 +100,7 @@ export default function FinancialTransparencyPage() {
           <Reveal delay={240}>
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/85">
               Generosity deserves transparency. When you give to FAITH Foundation,
-              you are entrusting us with resources meant to keep families housed and
-              equipped — and we take that trust seriously. This page lays out the
+              you are entrusting us with resources meant to help families become homeowners — and we take that trust seriously. This page lays out the
               commitments and standards that govern how we raise, steward, and
               report on every dollar.
             </p>

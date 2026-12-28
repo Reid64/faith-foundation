@@ -26,12 +26,12 @@ const STEPS = [
   {
     number: "3",
     title: "A gift becomes a voucher",
-    body: "FAITH Foundation converts those gifts into housing vouchers — direct down payment assistance that helps families achieve homeownership.",
+    body: "FAITH Foundation converts those gifts into down payment vouchers that help families achieve homeownership.",
   },
   {
     number: "4",
-    title: "A family stays housed",
-    body: "The voucher helps a struggling neighbor move toward homeownership, and the mission continues as more neighbors give.",
+    title: "A family moves toward ownership",
+    body: "The voucher helps a neighbor move toward homeownership, and the mission continues as more neighbors give.",
   },
 ];
 
@@ -49,7 +49,7 @@ export default function HousingVoucherPage() {
           <div className="max-w-2xl">
             <Reveal>
               <span className="inline-flex items-center rounded-full border border-green/50 bg-green/15 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-green-light backdrop-blur">
-                Flagship Program / Housing Assistance
+                Flagship Program / Down Payment Assistance
               </span>
             </Reveal>
             <Reveal delay={120}>
@@ -115,14 +115,14 @@ export default function HousingVoucherPage() {
               <StatCounter value={100} suffix="%" />
             </p>
             <p className="mt-2 text-sm font-bold uppercase tracking-[0.2em] text-navy/70">
-              Of every gift designated to this program goes directly to housing
+              Of every gift designated to this program goes directly to down payment
               voucher assistance.
             </p>
           </Reveal>
           <Reveal delay={120} className="lg:col-span-2">
             <p className="text-xl font-semibold leading-relaxed text-navy sm:text-2xl">
               When you designate your gift to the Housing Voucher Program, every
-              dollar funds direct housing assistance for families in need. Gifts
+              dollar funds direct down payment assistance for families in need. Gifts
               designated for operational support fund administration separately —
               so your housing gift does exactly what you intend.
             </p>
@@ -144,7 +144,7 @@ export default function HousingVoucherPage() {
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-charcoal/75">
               A simple, transparent flow turns community generosity into
-              stability for families in need.
+              homeownership for families in need.
             </p>
           </Reveal>
         </div>
@@ -209,7 +209,7 @@ export default function HousingVoucherPage() {
             </Reveal>
             <Reveal delay={180}>
               <p className="mt-6 text-lg leading-relaxed text-charcoal/80">
-                FAITH Foundation&apos;s housing vouchers are funded by the
+                FAITH Foundation&apos;s down payment vouchers are funded by the
                 generosity of a broad community of supporters —{" "}
                 <strong className="text-navy">
                   individual and corporate donors, grants, and community
@@ -231,7 +231,7 @@ export default function HousingVoucherPage() {
             <Reveal delay={300}>
               <p className="mt-4 text-lg leading-relaxed text-charcoal/80">
                 The model is transparent and sustainable. As our community of
-                supporters grows, so does the pool of housing assistance —
+                supporters grows, so does the pool of down payment assistance —
                 creating a steady source of funding for the families who need it
                 most.
               </p>
@@ -258,22 +258,23 @@ export default function HousingVoucherPage() {
           <Reveal delay={180}>
             <div className="mt-6 space-y-5 text-lg leading-relaxed text-charcoal/80">
               <p>
-                Housing vouchers from FAITH Foundation provide targeted housing
-                assistance to families facing a housing crisis. Funds are directed
-                toward helping families reach homeownership — closing the gap between
-                what a household can pay and what it owes so that a temporary
-                hardship does not become a permanent loss. Every voucher is
+                Down payment vouchers from FAITH Foundation provide targeted
+                assistance to families who are ready to buy a home but cannot
+                close the gap on their own. Funds are directed toward the down
+                payment. A voucher adds to what a family brings to closing; it
+                does not replace it. FAITH Foundation does not pay rent or
+                provide rental assistance of any kind. Every voucher is
                 stewarded with the same accountability we promise our donors: real
                 assistance, directed to real local need, with care and transparency.
               </p>
               <p>
                 Vouchers are most powerful as a path to homeownership. A family
-                stabilized by down payment assistance today can complete
+                approved for down payment assistance can complete
                 Homeownership Counseling to buy a home of their own — with their
                 counselor&apos;s guidance to help them prepare and sustain it.
                 Because our programs are sustained by the ongoing generosity of
-                donors and community partners, the very vouchers that once kept
-                them housed are sustained. This is the cycle of uplift at the
+                donors and community partners, the vouchers that helped
+                them buy are sustained for the next family. This is the cycle of uplift at the
                 heart of FAITH Foundation: neighbors helping neighbors, rooted in
                 faith, lifting families across Texas one home at a time.
               </p>
@@ -292,8 +293,8 @@ export default function HousingVoucherPage() {
               Apply for help — or help fund a voucher
             </h2>
             <p className="mx-auto mb-8 max-w-2xl text-lg leading-relaxed text-white/85">
-              If your family needs housing assistance, reach out today. If you want
-              to keep neighbors housed, your gift funds the vouchers that make it
+              If your family needs down payment assistance, reach out today. If you want
+              to help neighbors become homeowners, your gift funds the vouchers that make it
               possible.
             </p>
             <div className="flex flex-col justify-center gap-4 sm:flex-row">

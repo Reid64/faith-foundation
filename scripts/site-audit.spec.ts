@@ -288,7 +288,7 @@ test.describe("FORMS", () => {
     await page.locator("#name").fill("Audit Test");
     await page.locator("#email").fill("audit@example.com");
     await page.locator("#phone").fill("512-555-0134");
-    await page.locator("#subject").selectOption({ label: "Housing assistance" });
+    await page.locator("#subject").selectOption({ label: "Down payment assistance" });
     await page
       .locator("#message")
       .fill("Automated site audit — please disregard this message.");

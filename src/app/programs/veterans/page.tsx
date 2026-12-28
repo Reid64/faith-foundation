@@ -8,21 +8,21 @@ import { Cite } from "@/components/Citations";
 export const metadata: Metadata = {
   title: "Veterans Path Home — FAITH Foundation",
   description:
-    "FAITH Foundation's Veterans Path Home helps Texas veterans secure stable, affordable housing through housing assistance, case management, and benefits help.",
+    "FAITH Foundation's Veterans Path Home helps Texas veterans work toward a home of their own through down payment assistance, case management, and benefits help.",
   alternates: { canonical: "/programs/veterans" },
 };
 
 const ELIGIBILITY = [
   "Honorably or generally discharged veteran of any branch of the U.S. Armed Forces, including the National Guard and Reserves.",
-  "Currently experiencing homelessness, housing instability, or at imminent risk of losing your home anywhere in Texas.",
+  "Living in Texas and working toward buying a home of your own.",
   "Household income at or below 80% of the area median income for your community.",
-  "Willing to partner with a FAITH Foundation case manager to build and follow a personal housing stability plan.",
+  "Willing to partner with a FAITH Foundation case manager to build and follow a personal homeownership plan.",
 ];
 
 const SUPPORTS = [
   {
-    title: "Housing Stability Support",
-    body: "A direct connection to our housing vouchers and down payment assistance — the help that closes the gap between a veteran's income and the cost of safe, lasting housing they can call their own.",
+    title: "Down Payment Assistance",
+    body: "A direct connection to our down payment vouchers — the help that closes the gap between what a veteran has saved and the cost of a home they can call their own.",
   },
   {
     title: "Benefits navigation",
@@ -30,7 +30,7 @@ const SUPPORTS = [
   },
   {
     title: "Wraparound case management",
-    body: "A dedicated advocate who walks beside you — from the first application through move-in and beyond — connecting you to employment, counseling, and community.",
+    body: "A dedicated advocate who walks beside you — from the first application through closing and beyond — connecting you to employment, counseling, and community.",
   },
 ];
 
@@ -42,8 +42,8 @@ const CASE_STEPS = [
   },
   {
     number: "02",
-    title: "Stabilize",
-    body: "We move quickly to secure or protect safe housing, applying down payment assistance and housing vouchers where they close the gap fastest.",
+    title: "Plan",
+    body: "We build a homeownership plan with you and apply down payment assistance where it closes the gap.",
   },
   {
     number: "03",
@@ -86,8 +86,8 @@ export default function VeteransPathHomePage() {
             <Reveal delay={200}>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/85">
                 No one who served our country should have to fight for a roof over
-                their head. Veterans Path Home helps Texas veterans move from
-                instability to a place of their own — with dignity, urgency, and the
+                their head. Veterans Path Home helps Texas veterans move toward
+                a place of their own — with dignity, urgency, and the
                 respect their service has earned.
               </p>
             </Reveal>
@@ -131,7 +131,7 @@ export default function VeteransPathHomePage() {
                 that few of us can imagine — yet too many find that the hardest
                 battle comes after the uniform comes off. A lost job, a service
                 connected disability, a marriage under strain, or simply the rising
-                cost of rent can push a veteran from stability into a car, a couch,
+                cost of housing can push a veteran from stability into a car, a couch,
                 or the street. Across Texas, veterans are overrepresented among
                 those facing homelessness
                 <Cite label="VA/HUD" href="https://www.va.gov/homeless/pit-count.asp" />,
@@ -142,9 +142,8 @@ export default function VeteransPathHomePage() {
             <Reveal delay={150}>
               <p>
                 Veterans Path Home exists to keep that promise. We meet veterans
-                where they are — whether that is in unstable housing or already
-                without a home — and we move quickly to secure safe, affordable
-                housing. But we do not stop at a set of keys. We pair every veteran
+                where they are and help them build a realistic path to a home of
+                their own. But we do not stop at a set of keys. We pair every veteran
                 with a case manager who helps untangle the benefits system, rebuild
                 financial footing, and connect to the broader network of care that
                 turns a temporary roof into a lasting home. Our goal is simple: a
@@ -155,7 +154,7 @@ export default function VeteransPathHomePage() {
               <p>
                 This program is funded by the generosity of corporate and individual
                 donors who share our commitment to those who served — charitable gifts
-                that support direct housing assistance and help neighbors move toward
+                that support direct down payment assistance and help neighbors move toward
                 homeownership. When the community grows, so does our ability to bring
                 veterans home.
               </p>
@@ -324,7 +323,7 @@ export default function VeteransPathHomePage() {
               Ready to come home? We are ready to help.
             </h2>
             <p className="mx-auto mb-8 max-w-2xl text-lg leading-relaxed text-white/85">
-              If you are a veteran facing a housing crisis — or you know one — take
+              If you are a veteran working toward a home of your own — or you know one — take
               the first step today. There is no cost to apply, and every
               conversation is confidential and judgment-free.
             </p>

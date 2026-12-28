@@ -25,7 +25,7 @@ const FAQS = [
   {
     question: "Who does FAITH Foundation serve?",
     answer:
-      "We serve families and individuals across Texas who are working toward homeownership or facing housing instability. Our programs reach veterans, single parents, people in recovery, individuals reentering the community after incarceration, and working families who cannot bridge the gap to a down payment on their own.",
+      "We serve families and individuals across Texas who are working toward homeownership. Our programs reach veterans, single parents, people in recovery, individuals reentering the community after incarceration, and working families who cannot bridge the gap to a down payment on their own.",
   },
   {
     question: "How is FAITH Foundation funded?",
@@ -33,14 +33,14 @@ const FAQS = [
       "FAITH Foundation is funded by charitable giving from individuals and businesses, and by community fundraising. Our corporate partnership model invites homebuilders and construction companies to honor our down payment assistance vouchers as a direct discount to qualifying buyers and to make charitable contributions to FAITH Foundation. As a newly established organization we are actively building this donor and partner base, and we also intend to pursue grant funding. 100% of every gift designated for down payment assistance is used to support that program, while gifts designated for operational support fund administration. Our funding approach is set out in full on our Financial Transparency page.",
   },
   {
-    question: "What is a housing voucher and how do I qualify?",
+    question: "What is a down payment voucher and how do I qualify?",
     answer:
       "Our vouchers provide down payment assistance — direct financial help that closes the gap between a family and the keys to their own home. Eligibility generally requires that you live in Texas, demonstrate a need, and partner with our case-management process. Specific criteria vary by program; apply or contact us to review your situation.",
   },
   {
-    question: "How do I apply for housing assistance?",
+    question: "How do I apply for down payment assistance?",
     answer:
-      "You can apply directly through our Apply for Housing Assistance page, which walks you through a short multi-step application covering your information, household, and current housing situation. If you would rather talk it through first, contact us and a real person will help you understand your options.",
+      "You can apply directly through our Apply page, which walks you through a short multi-step application covering your information, household, and current housing situation. If you would rather talk it through first, contact us and a real person will help you understand your options.",
   },
   {
     question: "Is there a cost to receive help from FAITH Foundation?",
@@ -90,17 +90,17 @@ const FAQS = [
   {
     question: "How do I qualify for down payment assistance in Texas?",
     answer:
-      "To qualify for down payment assistance in Texas, you generally need to live in the state, demonstrate a genuine financial need, and be working toward stable homeownership. At FAITH Foundation, our down payment assistance vouchers are paired with a short application and a case-management conversation so we can understand your household, income, and goals. There is no cost to apply, and our team personally reviews every request. Start with our Apply for Housing Assistance page or call 888-497-6620 to learn what you may be eligible for.",
+      "To qualify for down payment assistance in Texas, you generally need to live in the state, demonstrate a genuine financial need, and be working toward stable homeownership. At FAITH Foundation, our down payment assistance vouchers are paired with a short application and a case-management conversation so we can understand your household, income, and goals. There is no cost to apply, and our team personally reviews every request. Start with our Apply page or call 888-497-6620 to learn what you may be eligible for.",
   },
   {
-    question: "What is a housing voucher and how does it work?",
+    question: "What is a down payment voucher and how does it work?",
     answer:
-      "A housing voucher is direct financial assistance that helps a family cover a specific housing cost — for FAITH Foundation, that means the down payment needed to close on a home of their own. Rather than a loan, our vouchers are funded by individual and corporate donors and directed straight toward the gap standing between a family and ownership. Each voucher is paired with case management and, where helpful, homebuyer instruction so families are set up to succeed. You can learn more on our Housing Voucher Program page.",
+      "A down payment voucher is direct financial assistance that helps a family cover a specific housing cost — for FAITH Foundation, that means the down payment needed to close on a home of their own. Rather than a loan, our vouchers are funded by individual and corporate donors and directed straight toward the gap standing between a family and ownership. Each voucher is paired with case management and, where helpful, homebuyer instruction so families are set up to succeed. You can learn more on our Housing Voucher Program page.",
   },
   {
-    question: "Can felons get housing assistance in Texas?",
+    question: "Can felons get down payment assistance in Texas?",
     answer:
-      "Yes. FAITH Foundation serves people reentering the community after incarceration, and having a record does not automatically disqualify you from our housing assistance. Our Second Chance Reentry program provides post-incarceration transitional housing, case management, and employment support designed specifically for returning citizens rebuilding their lives. We serve families of every background and circumstance without condition or preference. Reach out through our Apply page and a real person will help you understand your options.",
+      "Yes. FAITH Foundation serves people reentering the community after incarceration, and having a record does not automatically disqualify you from our down payment assistance. Our Second Chance Reentry program provides post-incarceration transitional housing, case management, and employment support designed specifically for returning citizens rebuilding their lives. We serve families of every background and circumstance without condition or preference. Reach out through our Apply page and a real person will help you understand your options.",
   },
   {
     question: "How do single mothers get help buying a home?",
@@ -108,19 +108,19 @@ const FAQS = [
       "Single parents are welcome to apply for down payment assistance through our Housing Voucher Program. Our vouchers provide the cash-to-close support that is often the biggest barrier to ownership for a single-income household. We also connect single-parent families with HUD-approved homeownership counseling partners so they can buy with confidence and keep their home for the long term. Apply online or call 888-497-6620 to talk through your situation.",
   },
   {
-    question: "What is the difference between a housing voucher and Section 8?",
+    question: "What is the difference between a down payment voucher and Section 8?",
     answer:
-      "Section 8 is a federal rental-assistance program run by public housing authorities, with long waitlists and strict federal rules. FAITH Foundation's housing vouchers are privately funded by donors, which lets us move faster and direct help where it is needed most — including down payment assistance that Section 8 does not provide. Our focus is on homeownership and lasting housing stability. We do not pay rent or provide eviction assistance. Because we are a nonprofit rather than a government agency, we can tailor support to each family through personal case management.",
+      "Section 8 is a federal rental-assistance program run by public housing authorities, with long waitlists and strict federal rules. FAITH Foundation's down payment vouchers are privately funded by donors, which lets us move faster and direct help where it is needed most — including down payment assistance that Section 8 does not provide. Our focus is on homeownership. We do not pay rent or provide eviction assistance. Because we are a nonprofit rather than a government agency, we can tailor support to each family through personal case management.",
   },
   {
     question: "How do I apply for first-time homebuyer programs in Texas?",
     answer:
-      "To apply for first-time homebuyer help through FAITH Foundation, start with our Apply for Housing Assistance page, which walks you through a short, confidential multi-step application. From there, our team refers you to a HUD-approved homeownership counseling partner and, if eligible, provides a down payment assistance voucher to help you close on your first home. We personally review every application — typically within three business days — and guide you on next steps. There is no cost to apply, and you can call 888-497-6620 with any questions.",
+      "To apply for first-time homebuyer help through FAITH Foundation, start with our Apply page, which walks you through a short, confidential multi-step application. From there, our team refers you to a HUD-approved homeownership counseling partner and, if eligible, provides a down payment assistance voucher to help you close on your first home. We personally review every application — typically within three business days — and guide you on next steps. There is no cost to apply, and you can call 888-497-6620 with any questions.",
   },
   {
     question: "Are there housing programs for veterans in Texas?",
     answer:
-      "Yes. FAITH Foundation's Veterans Path Home program helps Texas veterans secure stable, affordable housing through housing assistance, case management, and connection to the benefits they have earned. For veterans working toward ownership, we also offer down payment assistance vouchers and homeownership counseling referrals. Our goal is to move veterans from housing instability to a home of their own, honoring their service with practical support. Visit our Veterans Path Home page or apply online to get started.",
+      "Yes. FAITH Foundation's Veterans Path Home program helps Texas veterans work toward a home of their own through down payment assistance vouchers, homeownership counseling referrals, case management, and connection to the benefits they have earned. We do not pay rent or provide rental assistance. Visit our Veterans Path Home page or apply online to get started.",
   },
   {
     question: "What does a homeownership counselor do?",
@@ -144,8 +144,8 @@ const CATEGORIES = [
   {
     name: "Getting Help",
     questions: [
-      "What is a housing voucher and how do I qualify?",
-      "How do I apply for housing assistance?",
+      "What is a down payment voucher and how do I qualify?",
+      "How do I apply for down payment assistance?",
       "Is there a cost to receive help from FAITH Foundation?",
       "Do I have to share your faith to receive help?",
       "What educational or instruction programs do you offer?",
@@ -168,13 +168,13 @@ const CATEGORIES = [
     ],
   },
   {
-    name: "Housing Assistance in Texas",
+    name: "Down Payment Assistance in Texas",
     questions: [
       "How do I qualify for down payment assistance in Texas?",
-      "What is a housing voucher and how does it work?",
-      "Can felons get housing assistance in Texas?",
+      "What is a down payment voucher and how does it work?",
+      "Can felons get down payment assistance in Texas?",
       "How do single mothers get help buying a home?",
-      "What is the difference between a housing voucher and Section 8?",
+      "What is the difference between a down payment voucher and Section 8?",
       "How do I apply for first-time homebuyer programs in Texas?",
       "Are there housing programs for veterans in Texas?",
       "What does a homeownership counselor do?",
@@ -230,7 +230,7 @@ export default function FAQPage() {
           </Reveal>
           <Reveal delay={240}>
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/85">
-              Whether you are seeking housing assistance, considering a gift, or
+              Whether you are seeking down payment assistance, considering a gift, or
               hoping to volunteer, you probably have questions — and we want to make
               the answers easy to find. Below are the questions we hear most often
               about who we are, how our programs work, and how you can get involved.

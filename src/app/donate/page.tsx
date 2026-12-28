@@ -21,7 +21,7 @@ const TIERS = [
   {
     amount: "$50",
     name: "Neighbor",
-    body: "Covers an application or background-check fee that can stand between a struggling family and an approved lease — a small cost with an outsized impact.",
+    body: "Supports the down payment voucher fund that helps a Texas family move toward a home of their own.",
   },
   {
     amount: "$100",
@@ -101,7 +101,7 @@ export default function DonatePage() {
               Why Your Gift Matters
             </h2>
             <h3 className="heading-underline mt-3 text-3xl font-extrabold text-navy sm:text-4xl">
-              Stability begins with generosity
+              Homeownership begins with generosity
             </h3>
           </Reveal>
 
@@ -109,8 +109,8 @@ export default function DonatePage() {
             {/* Oversized statement */}
             <Reveal className="lg:col-span-7" delay={100}>
               <blockquote className="border-l-4 border-green pl-6 text-2xl font-bold leading-snug text-navy sm:text-3xl">
-                Too many of our neighbors are forced to choose between paying
-                rent and investing in their future.
+                Too many of our neighbors work hard for years and still cannot
+                save the down payment on a home.
               </blockquote>
               <div className="mt-8 space-y-5 text-lg leading-relaxed text-charcoal/80">
                 <p>

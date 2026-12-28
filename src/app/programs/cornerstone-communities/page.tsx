@@ -72,7 +72,7 @@ const communities: Community[] = [
     title: 'Transitional Housing Communities',
     subtitle: 'Stability First, Homeownership Next',
     description:
-      'Micro-apartment communities for individuals and families who need a stable bridge between crisis and permanent housing. Designed for short to medium-term stays with intensive support services that prepare residents for independent living and eventual homeownership through FAITH housing vouchers.',
+      'Micro-apartment communities for individuals and families who need a stable bridge between crisis and permanent housing. Designed for short to medium-term stays with intensive support services that prepare residents for independent living and eventual homeownership through FAITH down payment vouchers.',
     features: [
       {
         name: 'Furnished Micro-Apartments',
@@ -92,12 +92,12 @@ const communities: Community[] = [
       {
         name: 'Children and Family Services',
         description:
-          'After-school homework help, childcare coordination, and family counseling for single-parent residents, because housing stability starts with the whole family.',
+          'After-school homework help, childcare coordination, and family counseling for single-parent residents, because stability starts with the whole family.',
       },
       {
         name: 'Homeownership Pipeline',
         description:
-          'Residents who demonstrate stability and complete the financial readiness program become eligible for FAITH Foundation housing vouchers, opening the path from temporary housing to permanent homeownership.',
+          'Residents who demonstrate stability and complete the financial readiness program become eligible for FAITH Foundation down payment vouchers, opening the path from temporary housing to permanent homeownership.',
       },
       {
         name: 'On-Site Case Management',
@@ -255,7 +255,7 @@ export default function CornerstoneCommunitiesPage() {
             <span className="text-[#C8A951]">Not Just Houses</span>
           </h1>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-            Housing vouchers help families buy homes, but what happens when there
+            Down payment vouchers help families buy homes, but what happens when there
             are no affordable homes to buy? Cornerstone Communities is our plan to
             address both sides of that equation — purpose-built communities on
             donated land, creating the affordable housing inventory that voucher
@@ -609,7 +609,7 @@ export default function CornerstoneCommunitiesPage() {
               href="/donate"
               className="inline-block bg-[#C8A951] text-[#1B2A4A] font-bold px-8 py-4 rounded-lg hover:bg-[#b8993f] transition-colors text-lg shadow-lg hover:shadow-xl ring-2 ring-[#C8A951]/30"
             >
-              Donate to Housing Vouchers
+              Donate to Down Payment Vouchers
             </Link>
             <Link
               href="/volunteer"

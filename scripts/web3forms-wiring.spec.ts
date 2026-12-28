@@ -132,7 +132,7 @@ test("apply form POSTs ALL FOUR STEPS, not just step 4", async ({ page }) => {
 
   const fields = expectEnvelope(
     watcher.ours[0].body,
-    "FAITH Foundation — Housing Assistance Application"
+    "FAITH Foundation — Down Payment Voucher Application"
   );
 
   // Step 1
