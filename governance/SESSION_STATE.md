@@ -26,7 +26,7 @@
 > 390, 768 and 1440 px with no horizontal overflow.
 >
 > **Stated by Reid Whitesides on 2026-12-27, not verified from this repository:** the board
-> approves this direction; FAITH is a 501(c)(3); he tested the donation page and saw the money
+> approves this direction; FAITH is a 501(c)(3); Reid tested the donation page and saw the money
 > arrive.
 >
 > **Open before production:** attorney review of the wording; confirmation that the board vote
