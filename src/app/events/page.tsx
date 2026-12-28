@@ -5,7 +5,7 @@ import { img } from "@/lib/images";
 export const metadata: Metadata = {
   title: "Events — FAITH Foundation",
   description:
-    "Confirmed upcoming events from FAITH Foundation — a volunteer orientation on Zoom and the publication of our first annual impact summary.",
+    "Confirmed events from FAITH Foundation, a Texas 501(c)(3) nonprofit, including our first volunteer orientation on Zoom.",
   alternates: { canonical: "/events" },
 };
 
@@ -18,15 +18,6 @@ const EVENTS = [
     location: "Online (Zoom)",
     description:
       "Join us for our first volunteer orientation on Zoom. This session covers our mission, the families we serve, and the many ways to get involved — from supporting events to helping families navigate the path to homeownership. No special experience required, only a willingness to serve. Sign up through our volunteer page and we will send you the Zoom link and details ahead of the event.",
-  },
-  {
-    date: "November 24, 2026",
-    time: "Online",
-    category: "Transparency",
-    title: "Annual Impact Summary Published",
-    location: "faithfoundationsf.org",
-    description:
-      "FAITH Foundation publishes its first annual impact summary — a plain-language account of families served, down payment assistance vouchers distributed, and how every category of giving was put to work. Available on our impact and financial-transparency pages the moment it is published.",
   },
 ];
 

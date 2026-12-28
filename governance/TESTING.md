@@ -23,6 +23,10 @@
 | `scripts/site-audit.spec.ts` | 140 | live site, or `AUDIT_BASE_URL` | 139 passed, 0 failed (local build, 2026-08-16) |
 | `scripts/ad-grants-readiness.spec.ts` | 64 | live site, or `AUDIT_BASE_URL` | 62 passed, 2 skipped, 0 failed (local build, 2026-08-16) |
 
+**Run, 2026-12-27 (local build, branch `content/remove-per-sale-wording`):** `ad-grants-readiness`
++ `public-surface` 66 passed, 2 skipped; `site-audit` without FORMS 109 passed, 1 failed (Zeffy
+returns 403 to the test client; same result against production).
+
 **Combined run, 2026-08-16: 224 passed, 3 skipped, 0 failed** across four named suites — which
 was the blind spot: `web3forms-wiring` was not among them and had been red since Phase 20.
 

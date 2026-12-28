@@ -19,7 +19,7 @@ const COMMITMENTS = [
   },
   {
     title: "We report our outcomes openly",
-    body: "Transparency means showing our work on a schedule we commit to in advance. Our first annual impact summary is committed for November 24, 2026 and will report how many families were served and where assistance was directed. Until then our Impact page separates verified results from Year One targets rather than blending them, and when we fall short of a target we will say so.",
+    body: "FAITH Foundation is new and has no program results to report yet. We had committed to publishing our first annual impact summary on November 24, 2026. That date has passed and we have not published it. When there are verified results, we will report how many families were served and where assistance was directed. Until then our Impact page separates verified results from Year One targets rather than blending them, and when we fall short of a target we will say so.",
   },
   {
     title: "Donations are tax-deductible",
@@ -27,7 +27,7 @@ const COMMITMENTS = [
   },
   {
     title: "Our funding sources are disclosed",
-    body: "Our housing programs are funded by charitable giving from individuals and businesses and by community fundraising, and we intend to pursue grant funding as we grow. Our corporate partnership model invites homebuilders to honor FAITH Foundation down payment assistance vouchers as a direct discount to qualifying buyers and to make charitable contributions per home sold. As a newly established organization we are actively building that donor and partner base rather than reporting an established one, and we will name our funding sources as they are established so donors can trace how gifts sustain the work over time.",
+    body: "Our housing programs are funded by charitable giving from individuals and businesses and by community fundraising, and we intend to pursue grant funding as we grow. As a newly established organization we are actively building that donor and partner base rather than reporting an established one, and we will name our funding sources as they are established so donors can trace how gifts sustain the work over time.",
   },
   {
     title: "Donor privacy is protected",
@@ -446,9 +446,8 @@ export default function FinancialTransparencyPage() {
               Foundation is a recently established organization. We have not yet
               completed a full reporting year, so there is no audited financial
               statement or published Form 990 to link here yet. What we can offer
-              today is our IRS determination letter above, this account of how
-              gifts are designated and used, and a committed publication date for
-              our first annual impact summary. We would rather tell you that
+              today is our IRS determination letter above and this account of how
+              gifts are designated and used. We would rather tell you that
               plainly than imply a reporting history we do not have.
             </p>
           </div>

@@ -24,7 +24,8 @@ export const metadata: Metadata = {
  * beneficiary outcomes. Do not move a figure into the results section, and do
  * not add a named beneficiary or a quotation attributed to a real person,
  * unless the outcome actually occurred and the person consented. The first
- * annual impact summary is committed for November 24, 2026 (see /events).
+ * annual impact summary was committed for November 24, 2026 and was not
+ * published. Do not state a new date until the board sets one.
  */
 
 /** Operating standards and Year One goals. NOT results. */
@@ -142,15 +143,10 @@ export default function ImpactPage() {
               </p>
               <p className="mt-5 text-lg leading-relaxed text-charcoal/85">
                 We could fill this space with projections. We would rather leave
-                it accurate. Verified results will be published here and in our
-                first annual impact summary, committed for{" "}
-                <Link
-                  href="/events"
-                  className="font-semibold text-gold-dark underline underline-offset-2 hover:text-navy"
-                >
-                  November 24, 2026
-                </Link>
-                , including any target we miss.
+                it accurate. We had committed to publishing our first annual
+                impact summary on November 24, 2026. That date has passed and we
+                have not published it. When there are verified results, they
+                will be published here, including any target we miss.
               </p>
             </div>
           </Reveal>

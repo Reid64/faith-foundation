@@ -1,7 +1,40 @@
 # faith-foundation — SESSION STATE
 
-> Tracks the live execution session. LATEST ENTRY RECORDED: **SESSION 2026-09-18 — OFFICER
-> RESIGNATION AND INVISIBLE VACANCY.**
+> Tracks the live execution session. LATEST ENTRY RECORDED: **SESSION 2026-12-27 — FUNDING
+> AND IMPACT WORDING CORRECTED.**
+>
+> ## 2026-12-27 — FUNDING AND IMPACT WORDING CORRECTED
+>
+> **Branch `content/remove-per-sale-wording`, cut from `content/remove-rent-eviction-copy`.
+> PREVIEW ONLY. NOT MERGED, NOT IN PRODUCTION.** Text edits to existing sections; no layout,
+> middleware, API or database change.
+>
+> | Page | Change |
+> | --- | --- |
+> | `/financial-transparency` | Homebuilder partnership sentence ("per home sold", "direct discount") removed. Impact-summary promise replaced with a statement that the date passed and nothing was published. |
+> | `/faq` | Same homebuilder sentence removed from "How is FAITH Foundation funded?" (the FAQ JSON-LD is built from the same array). |
+> | `/donate` | $100 level: "a discounted home" is now "a home". |
+> | `/impact` | November 24, 2026 promise replaced with the same plain statement. No numbers added. |
+> | `/events` | "Annual Impact Summary Published" (November 24, 2026) removed; it did not happen. Metadata updated. |
+> | `/news` | The April 18 announcement retitled and updated to say the summary was not published. |
+> | `/programs/homeownership` | Heading "Your home, another family's hope" and two sentences implying that a buyer's purchase helps fund the next family removed. |
+>
+> **Checked:** tsc 0 errors; build clean; `ad-grants-readiness` + `public-surface` 66 passed,
+> 2 skipped; `site-audit` without its FORMS block 109 passed, 1 failed. The failure is the Zeffy
+> reachability request (HTTP 403 to the test client), and it fails the same way against
+> production. FORMS was not run because it sends real submissions. Changed pages were opened at
+> 390, 768 and 1440 px with no horizontal overflow.
+>
+> **Stated by Reid Whitesides on 2026-12-27, not verified from this repository:** the board
+> approves this direction; FAITH is a 501(c)(3); he tested the donation page and saw the money
+> arrive.
+>
+> **Open before production:** attorney review of the wording; confirmation that the board vote
+> covered it with the interested director abstaining; Reid's explicit go; and whether the
+> homebuilder arrangement recorded in the 2026-07-27 session entry was ever in effect.
+> Also open: `/events` and `/news` still present the October 11, 2026 orientation as upcoming.
+>
+> ---
 >
 > ## 2026-09-18 — Ron Landers resigned; presidency left vacant and invisible
 >

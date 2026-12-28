@@ -30,7 +30,7 @@ const FAQS = [
   {
     question: "How is FAITH Foundation funded?",
     answer:
-      "FAITH Foundation is funded by charitable giving from individuals and businesses, and by community fundraising. Our corporate partnership model invites homebuilders and construction companies to honor our down payment assistance vouchers as a direct discount to qualifying buyers and to make charitable contributions to FAITH Foundation. As a newly established organization we are actively building this donor and partner base, and we also intend to pursue grant funding. 100% of every gift designated for down payment assistance is used to support that program, while gifts designated for operational support fund administration. Our funding approach is set out in full on our Financial Transparency page.",
+      "FAITH Foundation is funded by charitable giving from individuals and businesses, and by community fundraising. As a newly established organization we are actively building this donor and partner base, and we also intend to pursue grant funding. 100% of every gift designated for down payment assistance is used to support that program, while gifts designated for operational support fund administration. Our funding approach is set out in full on our Financial Transparency page.",
   },
   {
     question: "What is a down payment voucher and how do I qualify?",
